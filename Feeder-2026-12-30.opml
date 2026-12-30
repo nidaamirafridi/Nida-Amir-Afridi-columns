@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="1.0">
+  <head>
+    <title>Feeder - RSS Feed Reader</title>
+    <dateCreated>2026-12-30T09:17:38Z</dateCreated>
+  </head>
+  <body>
+    <outline text="Introduction to Feeder" title="Introduction to Feeder" type="rss" xmlUrl="https://feeder.co/get-started-feed/2026-1" htmlUrl="https://feeder.co/help" rssfr-numPosts="0" rssfr-favicon="https://icons.feedercdn.com/feeder.co" rssfr-useNotifications="0" rssfr-updateInterval=""/>
+    <outline text="Nida Amir Afridi, Author at Minute Mirror" title="Nida Amir Afridi, Author at Minute Mirror" type="rss" xmlUrl="https://minutemirror.com.pk/author/nidaamir/feed/" htmlUrl="https://minutemirror.com.pk/author/nidaamir/" rssfr-numPosts="0" rssfr-favicon="https://icons.feedercdn.com/minutemirror.com.pk" rssfr-useNotifications="0" rssfr-updateInterval=""/>
+  </body>
+</opml>
